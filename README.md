@@ -1,6 +1,6 @@
 # AICT Lab 8 - Git and GitHub
 
-Student: Your Name
+Student: Mujeeb ur Rehman
 line change 2
 Section: BSAI FALL 2026
 
