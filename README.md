@@ -2,7 +2,7 @@
 
 Student: Your Name
 
-line change 2
+line change 1
 Section: BSAI FALL 2026
 
 ## About
