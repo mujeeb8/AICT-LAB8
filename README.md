@@ -2,7 +2,11 @@
 
 Student: Your Name
 
+<<<<<<< HEAD
 line change 1
+=======
+line change 2
+>>>>>>> bio-b
 Section: BSAI FALL 2026
 
 ## About
